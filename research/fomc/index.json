@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-06-17",
-    "title": "Federal Reserve issues FOMC statement",
-    "role": "fomc",
-    "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
-    "file": "2026-06-17_federal-reserve-issues-fomc-statement.txt"
-  },
-  {
-    "date": "2026-07-08",
-    "title": "Minutes of the Federal Open Market Committee, June 16-17, 2026",
-    "role": "fomc",
-    "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260708a.htm",
-    "file": "2026-07-08_minutes-of-the-federal-open-market-committee-june-16-17-2026.txt"
-  },
-  {
     "date": "2026-07-29",
     "title": "Federal Reserve issues FOMC statement",
     "role": "fomc",
@@ -54,5 +40,12 @@
     "role": "fomc",
     "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
     "file": "2026-11-18_minutes-of-the-federal-open-market-committee-october-27-28-2.txt"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Federal Reserve issues FOMC statement",
+    "role": "fomc",
+    "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "file": "2026-12-09_federal-reserve-issues-fomc-statement.txt"
   }
 ]

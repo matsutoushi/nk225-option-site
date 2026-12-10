@@ -1,0 +1,152 @@
+# FOMC Press Conference (transcript), 2026-12-09
+date: 2026-12-09
+role: chair
+source: https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf
+note: 記者の質問を含む逐語録。引用時は発言者を確認すること。
+
+December 9, 2026 Chairman Warsh’s Press Conference PRELIMINARY 
+
+Page 1 of 6 
+
+Transcript of Chairman Warsh’s Press Conference Opening Statement 
+December 9, 2026 
+
+CHAIRMAN WARSH. Good day. Welcome, everyone. Seems a little busier than 
+usual. 
+This morning, by unanimous vote, the FOMC decided to raise the federal funds rate by 
+¼ percentage point to 4 to 4¼ percent, in support of the Federal Reserve’s dual mandate. You 
+heard this at two o’clock, but it’s worth repeating. 
+Economic activity is expanding at a strong pace. But uncertainty remains elevated—
+owing, in part, to geopolitical developments. Still, domestic spending has been resilient. 
+Productivity growth is strong, and capital investment remains robust. Job gains have kept pace 
+with the workforce, and the unemployment rate has changed little. 
+But inflation remains elevated. Today’s policy action will help support a timely return of 
+inflation to the Committee’s 2 percent goal. The Committee will deliver price stability, a 
+statement of our resolve that bears repeating. 
+Today we’ve also released the Summary of Economic Projections, the so-called dot plot. 
+As is my practice—you’ve heard this before—I did not submit a dot of my own, but I pledged to 
+my colleagues six months ago that I will dutifully report on their dot plot until we’ve determined 
+a different practice, something I anticipate in the new year. Now, this document collects the 
+individual views of FOMC participants. In the Summary’s median projections, real GDP rises at 
+2.9 percent this year and 2.5 percent next year. Total PCE inflation runs at 3.7 percent this year, 
+falling to 2.4 percent next year. The unemployment rate ends this year at 4.1 percent and next 
+year, just a touch higher, at 4.2. The median participant projects the appropriate federal funds 
+rate to rise to 4.6 percent at the end of next year. 
+December 9, 2026 Chairman Warsh’s Press Conference PRELIMINARY 
+
+Page 2 of 6 
+
+This summer, as many of you know, I outlined a set of guiding principles in Jackson 
+Hole—around here we call it the Jackson Hole framework. Among these principles, I 
+emphasized that monetary policy must do its part to ensure that the aggregate demand side of the 
+economy is broadly consistent with aggregate supply. My colleagues and I continue to assess the 
+economy closely, to see what’s really going on. 
+Here are some of the key elements of our current assessment. 
+Let’s start with overall activity. Real GDP advanced in the third quarter at an annual rate 
+over 4 percent, and growth in the fourth quarter appears to be quite strong as well. Consumer 
+spending remains resilient, and business fixed investment—a subject we’ve talked about 
+frequently—continues to expand at a remarkable pace. 
+While investment growth is relatively broad-based, the technology sector remains the 
+largest driver. Advances in superintelligence are having a significant effect on our economy, and 
+on the economies of our biggest trading partners. 
+These advances hold great promise, though we are right to be concerned that bad actors 
+are using these new technologies to disrupt the U.S. financial system. At the Fed we are alert to 
+these risks. We are being vigilant, working with our counterparts across the government to 
+address vulnerabilities, and defending infrastructure and critical systems. As a supervisor and 
+regulator of financial institutions across the country, we are actively engaged in efforts to step up 
+both preparedness and resiliency. 
+Let’s return to the state of the economy. We observe a labor market that’s close to full 
+employment. Last Friday’s report shows a jobless rate that remains around 4 percent, a 
+testament to economic strength. Job openings have trended up just a bit, while layoffs have 
+December 9, 2026 Chairman Warsh’s Press Conference PRELIMINARY 
+
+Page 3 of 6 
+
+remained subdued. Average monthly payroll gains have been lower in recent months by 
+historical standards, but I’d call that consistent with modest growth in the labor force. 
+Inflation, meanwhile, has remained too high. And it’s not just bad for the economy in 
+some textbook, macro sense. More than that, it erodes people’s sense of well-being, making it 
+among the most regressive and unfair burdens for our fellow Americans. Well, we at the Fed are 
+working to do something about it. 
+The most recent headline numbers show the 12-month change in PCE prices rose at 
+3.8 percent, and core prices 3.3 percent. Then I go through an exercise, which I do frequently, to 
+try to look behind those numbers. If I were to look at the 199 individual components of PCE 
+price measures over the past 12 months, what do we find? Fifty-two percent of those goods and 
+services showed price increases above 3 percent. That is still well above the 32 percent level in 
+the two decades that preceded the pandemic and its aftermath. Now, the six-month measure has 
+shown a bit of improvement, as did the measure I just referenced, but I wouldn’t take too much 
+from that. It’s still telling us largely the same story. 
+Now, again, these numbers aren’t perfect, and they’re backward-looking by definition, 
+but they point to an economy that, while quite strong overall, has some supply and demand 
+imbalances—a result, in part, of shocks and past monetary policy decisions. The imbalances, in 
+turn, have affected trends in consumer prices. To understand how our recent policies are 
+working to reduce inflationary pressures, let’s assess common transmission mechanisms of 
+monetary policy. 
+Now, first a little bit of the textbook. Most transmission channels operate through 
+financial conditions of one kind or another. Monetary policy affects borrowing costs throughout 
+the economy. Tighter monetary policy should temper elevated investor risk-taking, including 
+December 9, 2026 Chairman Warsh’s Press Conference PRELIMINARY 
+
+Page 4 of 6 
+
+heightened leverage. Tighter policy might also cause higher and more disparate risk premiums 
+in certain parts of the equity and debt markets. It might also bring about stricter bank lending 
+standards to certain firms and for some activities. And all else equal, tighter policy would lift the 
+exchange value of the dollar. 
+So what’s happened? Since our policy action in September, it’s clear that financial 
+conditions have tightened for some businesses and households. While 10-year yields are 
+basically flat since then, what do we see? Spreads on the lowest-rated corporate bonds have 
+increased rather considerably—that is, the least capitalized firms are finding credit somewhat 
+harder to come by. 
+Financial markets, too—they’re experiencing bouts of volatility, as market participants 
+scrutinize some individual firms and some sectors, querying in some cases whether the scale of 
+investment will be justified by expected revenues. Some market participants are also asking, 
+“When?” 
+What about households? Borrowing costs for mortgages and consumer credit are up just 
+a bit. But consumers are showing their resilience, and they will be the biggest beneficiaries of 
+lower inflation. 
+Now, it’s not the Fed’s role to make pronouncements on the dollar—that’s the province 
+of the Treasury Secretary and, of course, of the President. But we do monitor the foreign-
+exchange value of the dollar and its implications for output, for employment, and for inflation. 
+Since our rate decision in September, the dollar has appreciated by nearly 5 percent on a trade-
+weighted basis, putting downward pressure on inflation largely through lower import prices. 
+And the stronger demand for dollar-denominated assets is an unmistakable vote of confidence in 
+our country’s economy and its prospects. 
+December 9, 2026 Chairman Warsh’s Press Conference PRELIMINARY 
+
+Page 5 of 6 
+
+In short, financial conditions are tighter, partly in response to our conduct of monetary 
+policy. And while the tightening has been substantial for some firms and some sectors, I would 
+be hard-pressed to characterize overall financial conditions as tight. 
+Beyond that, however, forward-looking market-based measures of inflation have moved 
+in the right direction. The decline in inflation compensation has coincided with declines in 
+energy and a broad range of other commodity prices. And longer-term measures of inflation 
+compensation? Well, they remain well-anchored, demonstrating that our commitment to price 
+stability, reaffirmed today, continues to register quite plainly in markets. 
+While these readings are encouraging, what matters for policy is what happens next to the 
+real economy—that is, the change in prices and behaviors of households and of businesses. The 
+true test of policy isn’t just whether it’s working on Wall Street, but whether it works for Main 
+Street, and we at the Fed will be watching. 
+At a time of fast-moving events in technology, the economy, and geopolitics, there’s no 
+escaping uncertainties. Yet the Fed’s job is to be serious and steady, deliberative and decisive. 
+My standard for policy action is the one I defined in the Jackson Hole framework: We 
+have to be confident that underlying inflation is moving to our objective, clearly and at sufficient 
+speed. The trends going into today’s meeting showed that further action was needed. So, by 
+unanimous vote just earlier today, we removed a second dose of accommodation. 
+We’re using our tools to lower inflation. In a vigorous, resilient economy quite near full 
+employment, our aim is to make this period of expansion longer, more durable, and more far-
+reaching. 
+December 9, 2026 Chairman Warsh’s Press Conference PRELIMINARY 
+
+Page 6 of 6 
+
+And I should note we are not acting alone: other major central banks appear to be making 
+judgments similar to ours. Inflation is a problem not confined to our shores. So a synchronous 
+tightening is to be expected. 
+Now, that’s the shape of things as we near the end of 2026 and look to the New Year. 
+In the weeks to come, we’ll start to receive some of the findings of the Task Forces 
+you’ve heard me speak about from this podium, we’ll be considering changes to improve the 
+conduct of monetary policy, and taking appropriate action as circumstances require. 
+But all of that is for another day. For now, I want to wish all of you the very best for this 
+holiday season, and to take any questions you might have. Thank you.
