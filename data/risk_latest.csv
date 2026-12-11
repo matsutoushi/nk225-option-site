@@ -1,17 +1,17 @@
 group,key,ja,disp,date,signal
 recession,sahm,Sahmルール,-0.03,2026-11-01,green
-recession,claims,新規失業保険申請(4週平均),194k,2026-11-28,green
-recession,t10y3m,イールドカーブ(10年-3ヶ月),+0.54%,2026-12-09,green
-recession,t10y2y,イールドカーブ(10年-2年),+0.14%,2026-12-09,yellow
+recession,claims,新規失業保険申請(4週平均),192k,2026-12-05,green
+recession,t10y3m,イールドカーブ(10年-3ヶ月),+0.57%,2026-12-10,green
+recession,t10y2y,イールドカーブ(10年-2年),+0.15%,2026-12-10,yellow
 recession,cp_prob,景気後退確率(Chauvet-Piger),1.2%,2026-10-01,green
 recession,nyfed_prob,NY連銀 12ヶ月先景気後退確率,15.7%,2027-11,green
-inflation,bei10,期待インフレ率(10年BEI),2.11%,2026-12-09,green
-inflation,f5y5y,期待インフレ率(5年先5年),2.08%,2026-12-09,green
-inflation,cpi,米CPI(前年比),4.1%,2026-10,red
+inflation,bei10,期待インフレ率(10年BEI),2.13%,2026-12-10,green
+inflation,f5y5y,期待インフレ率(5年先5年),2.12%,2026-12-10,green
+inflation,cpi,米CPI(前年比),3.7%,2026-11,yellow
 inflation,corepce,米コアPCE(前年比),3.3%,2026-10,yellow
 inflation,jpcpi,日本CPI(前年比),-0.4%,2021-06,green
 inflation,wti,WTI原油(前年比),$84 (+43%),2026-12-08,yellow
 stress,nfci,シカゴ連銀 金融環境指数,-0.42,2026-12-04,green
 stress,stlfsi,セントルイス連銀 金融ストレス指数,-0.45,2026-12-04,green
-stress,hy,ハイイールド債スプレッド,3.60%,2026-12-08,green
-stress,vix,VIX指数,21.8,2026-12-08,yellow
+stress,hy,ハイイールド債スプレッド,3.65%,2026-12-09,green
+stress,vix,VIX指数,20.7,2026-12-09,yellow
