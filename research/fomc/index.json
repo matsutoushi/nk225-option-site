@@ -47,5 +47,12 @@
     "role": "fomc",
     "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
     "file": "2026-12-09_federal-reserve-issues-fomc-statement.txt"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+    "role": "fomc",
+    "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "file": "2026-12-30_minutes-of-the-federal-open-market-committee-december-8-9-20.txt"
   }
 ]
